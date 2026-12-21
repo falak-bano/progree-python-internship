@@ -4,7 +4,7 @@ This repository contains my work for the **Remote Python Programming Internship*
 
 **Intern:** Falak Bano
 
-**Program:** BSIT, Government College University Hyderabad
+**Program:** Remote One Month Internship Program
 
 **LinkedIn:** [linkedin.com/in/falak-bano](https://www.linkedin.com/in/falak-bano)
 
