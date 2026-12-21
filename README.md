@@ -14,8 +14,8 @@ This repository contains my work for the **Remote Python Programming Internship*
 |------|-------------|--------|
 | Task 1 | Professional LinkedIn announcement | Completed |
 | Task 2 | Fibonacci generation module (`task2/`) | Completed |
-| Task 3 | File organizer and text-parsing script (`task3/`) | In progress |
-| Task 4 | Rule-based multi-intent chatbot (`task4/`) | In progress |
+| Task 3 | File organizer and text-parsing script (`task3/`) | Completed |
+| Task 4 | Rule-based multi-intent chatbot (`task4/`) | Completed |
 
 ## Task 2: Fibonacci Module
 
