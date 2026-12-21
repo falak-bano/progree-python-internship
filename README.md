@@ -3,7 +3,9 @@
 This repository contains my work for the **Remote Python Programming Internship** at **Progree** (December 2026 – January 2027).
 
 **Intern:** Falak Bano
+
 **Program:** BSIT, Government College University Hyderabad
+
 **LinkedIn:** [linkedin.com/in/falak-bano](https://www.linkedin.com/in/falak-bano)
 
 ## Tasks
